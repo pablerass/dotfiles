@@ -6,8 +6,8 @@ script_path=`dirname $script`
 
 # Specify package
 app=musescore
-ver=4.7.6
-number=261022093
+ver=4.7.8
+number=261202124
 arch=x86_64
 package=MuseScore-Studio-$ver.$number-$arch.AppImage
 
